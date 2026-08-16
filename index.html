@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FurrySnake 🦊</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="game-container">
+
+        <header>
+            <h1>🦊 FurrySnake</h1>
+
+            <div class="scores">
+                <div>
+                    SCORE
+                    <span id="score">0</span>
+                </div>
+
+                <div>
+                    RECORD
+                    <span id="highScore">0</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <div id="gameWrapper">
+
+                <canvas id="gameCanvas"></canvas>
+
+                <div id="startScreen" class="screen">
+
+                    <div class="fox-big">🦊</div>
+
+                    <h2>FurrySnake</h2>
+
+                    <p>
+                        Aide le petit renard à manger
+                        toutes les pommes !
+                    </p>
+
+                    <button id="startButton">
+                        🐾 JOUER
+                    </button>
+
+                </div>
+
+                <div id="gameOverScreen" class="screen hidden">
+
+                    <div class="fox-big">💀🦊</div>
+
+                    <h2>Game Over</h2>
+
+                    <p>
+                        Score :
+                        <strong id="finalScore">0</strong>
+                    </p>
+
+                    <button id="restartButton">
+                        🔄 REJOUER
+                    </button>
+
+                </div>
+
+            </div>
+
+            <div class="controls">
+
+                <button class="control empty"></button>
+
+                <button class="control" data-direction="up">
+                    ⬆️
+                </button>
+
+                <button class="control empty"></button>
+
+                <button class="control" data-direction="left">
+                    ⬅️
+                </button>
+
+                <button class="control" data-direction="down">
+                    ⬇️
+                </button>
+
+                <button class="control" data-direction="right">
+                    ➡️
+                </button>
+
+            </div>
+
+        </main>
+
+        <footer>
+            🦊 FurrySnake • Mange 🍎 et deviens le plus grand renard !
+        </footer>
+
+    </div>
+
+    <script src="game.js"></script>
+
+</body>
+</html>
